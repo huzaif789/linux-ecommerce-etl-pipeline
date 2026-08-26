@@ -1,0 +1,9 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,status
+1001,C001,P001,2026-08-01,2,500,Completed
+1002,C002,P002,2026-08-01,1,1200,Completed
+1003,C003,P003,2026-08-02,3,250,Cancelled
+1004,C001,P003,2026-08-02,4,250,Completed
+1005,C004,P004,2026-08-03,2,800,Completed
+1006,C005,P001,2026-08-03,1,500,Completed
+1007,C002,P004,2026-08-04,2,800,Completed
+1008,C006,P002,2026-08-04,1,1200,Completed
